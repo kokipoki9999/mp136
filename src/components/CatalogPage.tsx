@@ -536,6 +536,12 @@ const PRODUCTS: Product[] = [
     name: 'Natural Marble Bowl',
     href: 'https://www.amazon.com/dp/B0GKX5ZC2G?asc_item-id=amzn1.ideas.53H8EUHAKZSS&th=1&linkCode=ll2&tag=maisonpacem05-20&linkId=0369a50b7f862e0eacf1a545433b1a67&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl',
   },
+  {
+    src: '/simple-clear-carafe.png',
+    alt: 'Bedside Water Carafe, 2 pcs',
+    name: 'Bedside Water Carafe, 2 pcs',
+    href: 'https://www.amazon.com/dp/B09B7989F4?psc=1&pd_rd_i=B09B7989F4&pd_rd_w=MACnM&content-id=amzn1.sym.17345c9b-ef8c-4a79-bcd9-8894b1e1e0ea&pf_rd_p=17345c9b-ef8c-4a79-bcd9-8894b1e1e0ea&pf_rd_r=AQA10FA1Y5EKH4679BYN&pd_rd_wg=hXZ2z&pd_rd_r=fe74e119-162b-4b6e-9ade-e3c7388a6643&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw&linkCode=ll2&tag=maisonpacem05-20&linkId=4bb5932161919b6906db5dcf2d29b474&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl',
+  },
 ];
 
 export function CatalogPage() {
