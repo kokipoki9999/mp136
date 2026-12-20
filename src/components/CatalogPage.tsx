@@ -530,6 +530,12 @@ const PRODUCTS: Product[] = [
     name: 'Accent Silver Tray',
     href: 'https://www.amazon.com/dp/B0C53ZPTX2?asc_item-id=amzn1.ideas.53H8EUHAKZSS&th=1&linkCode=ll2&tag=maisonpacem05-20&linkId=46e40a79f7471f761aa5e92b03a14bc6&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl',
   },
+  {
+    src: '/marble-bowl.png',
+    alt: 'Natural Marble Bowl',
+    name: 'Natural Marble Bowl',
+    href: 'https://www.amazon.com/dp/B0GKX5ZC2G?asc_item-id=amzn1.ideas.53H8EUHAKZSS&th=1&linkCode=ll2&tag=maisonpacem05-20&linkId=0369a50b7f862e0eacf1a545433b1a67&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl',
+  },
 ];
 
 export function CatalogPage() {
