@@ -524,6 +524,12 @@ const PRODUCTS: Product[] = [
     name: 'Black Accent Candle',
     href: 'https://www.amazon.com/Napa-Home-Garden-6-Wick-Candle/dp/B07QP9T3FW?ie=UTF8&linkCode=ll2&tag=maisonpacem05-20&linkId=90f27a90722020ebb6fdf3103229a8ac&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl',
   },
+  {
+    src: '/accent-tray.png',
+    alt: 'Accent Silver Tray',
+    name: 'Accent Silver Tray',
+    href: 'https://www.amazon.com/dp/B0C53ZPTX2?asc_item-id=amzn1.ideas.53H8EUHAKZSS&th=1&linkCode=ll2&tag=maisonpacem05-20&linkId=46e40a79f7471f761aa5e92b03a14bc6&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl',
+  },
 ];
 
 export function CatalogPage() {
