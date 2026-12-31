@@ -548,6 +548,12 @@ const PRODUCTS: Product[] = [
     name: 'Brass Finish Martini Table',
     href: 'https://www.amazon.ca/dp/B0C2F5XGZ6?pd_rd_i=B0C2F5XGZ6&pd_rd_w=K6TSM&content-id=amzn1.sym.9bd45040-31dd-4792-bd5a-341290ebe305&pf_rd_p=9bd45040-31dd-4792-bd5a-341290ebe305&pf_rd_r=2C4PAAG9AHPMQP97HJEH&pd_rd_wg=DToHO&pd_rd_r=4f7c17cf-d49d-4651-8db6-cdcc1a5a515a&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM&th=1&linkCode=ll2&tag=maisonpacem0e-20&linkId=ec223c6c7eab6c8314ea6b5a77c4a392&gaOptInStatus=true&ref_=as_li_ss_tl',
   },
+  {
+    src: '/dainty-dinnerware.webp',
+    alt: 'Damask-embossed Dinnerware Set, 16 pcs',
+    name: 'Damask-embossed Dinnerware Set, 16 pcs',
+    href: 'https://www.amazon.com/dp/B0DF269XFX?asc_item-id=amzn1.ideas.2NIPCCRTMDD5O&th=1&linkCode=ll2&tag=maisonpacem05-20&linkId=9b6c7bea2a6c5713be041e8071dc5e9a&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl',
+  },
 ];
 
 export function CatalogPage() {
