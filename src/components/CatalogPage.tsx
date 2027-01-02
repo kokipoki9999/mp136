@@ -554,6 +554,12 @@ const PRODUCTS: Product[] = [
     name: 'Damask-embossed Dinnerware Set, 16 pcs',
     href: 'https://www.amazon.com/dp/B0DF269XFX?asc_item-id=amzn1.ideas.2NIPCCRTMDD5O&th=1&linkCode=ll2&tag=maisonpacem05-20&linkId=9b6c7bea2a6c5713be041e8071dc5e9a&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl',
   },
+  {
+    src: '/black-dinnerware-set.webp',
+    alt: 'Black Dinnerware Set, 16 pcs',
+    name: 'Black Dinnerware Set, 16 pcs',
+    href: 'https://www.amazon.com/Gibson-Soho-Lounge-Stoneware-Dinnerware/dp/B0DNLQFSJ6?ie=UTF8&th=1&linkCode=ll2&tag=maisonpacem05-20&linkId=ac22e614eef3659689b38e9c454048a0&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl',
+  },
 ];
 
 export function CatalogPage() {
